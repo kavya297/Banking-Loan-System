@@ -1,0 +1,5 @@
+
+.env
+loans.json
+__pycache__/
+*.pyc
